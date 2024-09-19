@@ -7,7 +7,7 @@
 |4|BW Gtfs -> EPIP -> GTFS [(data)](https://www.nvbw.de/open-data/fahrplandaten/fahrplandaten-ohne-liniennetz) | not working |
 |5|SNCF NeTEx -> EPIP -> GTFS [(data)](https://transport.data.gouv.fr/datasets?q=SNCF+NeTEx) | not working |
 |6|[Trenitalia and regions](https://nap-1926.it/nap/mmtis/public/catalog/Dataset) | not working |
-|7|SOLEA GTFS -> EPIF -> GTFS [(data)](https://transport.data.gouv.fr/datasets/fr-200052264-t0014-0000-1)| not working |
+|7|SOLEA GTFS -> EPIF -> GTFS [(data)](https://transport.data.gouv.fr/datasets/fr-200052264-t0014-0000-1)| yes |
 |8|AT example data [(data)](https://mobilitydata.gv.at/daten/soll-fahrplandaten-netex) | data needed |
 |9|Swiss DRT NeTEx -> EPIP -> GTFS [(data)](https://opentransportdata.swiss/de/dataset/netex_tt_odv) | later 1.2 |
 |10|Swiss skilifts NeTEx -> EPIP [(data)](https://opentransportdata.swiss/de/dataset/seilbahnen-netex) | data problems |
