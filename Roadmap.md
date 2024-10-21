@@ -1,7 +1,7 @@
 Last actualized 2024-10-21
 
 # V.1.0, 2024-12-01
-|--|--|--|
+
 |#|Description|Priority|
 |--|--|--|
 |1|Can transform a Swiss NeTEx file into an EPIP in 12 hours|1|
@@ -13,10 +13,25 @@ Last actualized 2024-10-21
 |7|Is reliable in its usage.|1|
 |8|Is hosted on its own github repo and cleared from clutter|1|
 |9|Does run through script_regression.txt without error (will check all main transforms except performance)|1|
+|10|Can transform an EPIP file into GTFS (12 hours for Swiss data)|2|
+|11|Related explorer can extract a journey, line, operator from EPIP and Swiss data. The result is valid|2|
+|12|Provides useful error messages|3|
 
+#V.1.1, 2025-01-15
+|#|Description|Priority|
+|--|--|--|
+|13|Can read SNCF data after preprocessing|1|
+|14|Can read DB data after preporcessing|1|
+|15|Can read AT data (VDV 462) and create EPIP and GTFS|1|
+|16|Can read italian data and create EPIP and GTFS|1|
 
-#V.0.3, 2024-12-01
-* NeTEX -> SIRI
-* Speed up for larger files
-
+#V.1.2, 2025-04-15
+|#|Description|Priority|
+|--|--|--|
+|17|Can export an operating day as SIRI PT|1|
+|18|Supports AvailabilityConditions in many different places|2|
+|19|CoupledJourney is supported correctly|2|
+|20|HeadwayJourneys and TemplateJourneys are supported|2|
+|21|Swiss skilifts supported in transform to EPIP and GTFS|1|
+|22|Demand responsive support for NeTEx (based on Swiss NeTEx and GTFS Flex)|1|
 
