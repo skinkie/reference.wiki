@@ -8,6 +8,10 @@ Last actualized 2024-10-21
 |2|Can transform a full Swiss NeTEx file into a GTFS in 12 hours|1|
 |3|Can transform Flixbus GTFS to EPIP in 3 hours|1|
 |4|Can transform a Blablacar GTFS to EPIP in 2 hours |1|
+|23|Can covert Dutch Profile into EPIP |1|
+|24|Can convert EPIP into Dutch Profile|1|
+|25|CCan derive geographical "Rote" into "ServiceLink" (EPIP) |1|
+
 |5|Has a description on how to install and run the software|1|
 |6|Has notes and diagrams about the architecture and database usage|1|
 |7|Is reliable in its usage.|1|
