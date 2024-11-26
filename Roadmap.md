@@ -1,6 +1,6 @@
-Last actualized 2024-10-21
+Last actualized 2024-11-24
 
-# V.1.0, 2024-12-01
+# V.1.0, 2024-12-15
 
 |#|Description|Priority|
 |--|--|--|
@@ -10,17 +10,17 @@ Last actualized 2024-10-21
 |4|Can transform a Blablacar GTFS to EPIP in 2 hours |1|
 |23|Can covert Dutch Profile into EPIP |1|
 |24|Can convert EPIP into Dutch Profile|1|
-|25|Can derive geographical "Route" into "ServiceLink" (EPIP) |1|
+|25|Can derive geographical "Route" into "ServiceLink" (EPIP) (TODO) |1|
 |5|Has a description on how to install and run the software|1|
 |6|Has notes and diagrams about the architecture and database usage|1|
-|7|Is reliable in its usage.|1|
+|7|Is reliable in its usage. (TO TEST)|1|
 |8|Is hosted on its own github repo and cleared from clutter|1|
 |9|Does run through script_regression.txt without error (will check all main transforms except performance)|1|
 |10|Can transform an EPIP file into GTFS (12 hours for Swiss data)|2|
 |11|Related explorer can extract a journey, line, operator from EPIP and Swiss data. The result is valid|2|
 |12|Provides useful error messages|3|
 
-#V.1.1, 2025-01-15
+#V.1.1, 2025-02-01
 |#|Description|Priority|
 |--|--|--|
 |13|Can read SNCF data after preprocessing|1|
