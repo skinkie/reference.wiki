@@ -8,3 +8,13 @@ Simple GTFS for the transform
 A simple NeTEx to show interchanges
 
 [swiss_interchange.zip](https://github.com/user-attachments/files/18201749/swiss_interchange.zip)
+
+# NL examples
+- [NeTEx_TESO_TESO_20241112_20241112.xml.gz](https://github.com/user-attachments/files/18202156/NeTEx_TESO_TESO_20241112_20241112.xml.gz)
+- [NeTEx_WPD_WPD_20241112_20241112.xml.gz](https://github.com/user-attachments/files/18202160/NeTEx_WPD_WPD_20241112_20241112.xml.gz)
+- [NeTEx_WSF_WSF_20241112_20241112.xml.gz](https://github.com/user-attachments/files/18202170/NeTEx_WSF_WSF_20241112_20241112.xml.gz)
+- [NeTEx_WSF_WSF_20241203_20241203.xml.gz](https://github.com/user-attachments/files/18202171/NeTEx_WSF_WSF_20241203_20241203.xml.gz)
+
+# Blablacar
+[blablacar.zip](https://github.com/user-attachments/files/18202184/blablacar.zip)
+
