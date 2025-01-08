@@ -1,4 +1,4 @@
-Our GTFS implementation considers a mapping towards DayType, DayTypeAssignment and UicOperatingPeriod. This allows for a single DayType to facilitate calendars.txt via DaysOfWeek, and calendar_dates.txt via ValidDayBits. In addition we are able to do a transitive conversion via a positive DayTypeAssignment (IsAvailable=True) and a negative DayTypeAssignment (IsAvailable=False).
+Our GTFS implementation considers a mapping towards DayType, DayTypeAssignment and OperatingPeriod. This allows for a single DayType to facilitate calendars.txt via DaysOfWeek and OperatingPeriod, and calendar_dates.txt via DayTypeAssignment.
 
 ```mermaid
 classDiagram
@@ -26,5 +26,5 @@ classDiagram
     -ValidDayBits : bitstring
   }
   DayTypeAssignment "N" -- "1" DayType
-  DayTypeAssignment "N" -- "1" UicOperatingPeriod
+  DayTypeAssignment "N" -- "1" OperatingPeriod
 ```
