@@ -6,17 +6,19 @@ classDiagram
   note for DayType "Analogue to GTFS service_id"
   class DayType {
     -id : str
+    -properties: PropertyOfDay
   }
   class DayTypeAssignment{
     -id : str
     -DayTypeRef: DayType
-    -UicOperatingPeriodRef: UicOperatingPeriod
+    -OperatingPeriodRef: OperatingPeriod
+    -Date: date
     -IsAvailable: bool
   }
-  note for UicOperatingPeriod "FromDate, ToDate, DaysOfWeek can be used as calendar.txt"
-  note for UicOperatingPeriod "ValidDayBits can be used as calendar_dates.txt"
+  note for OperatingPeriod "FromDate, ToDate can be used as calendar.txt"
+  note for DayTypeAssignment "DateTypeAssignment with direct Date reference can be used as calendar_dates.txt"
 
-  class UicOperatingPeriod{
+  class OperatingPeriod{
     -id : str
     -FromDate: Date
     -ToDate: Date
