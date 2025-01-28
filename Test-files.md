@@ -7,7 +7,8 @@ Simple GTFS for the transform
 # swiss_interchange.zip
 A simple NeTEx to show interchanges
 
-[swiss_interchange.zip](https://github.com/user-attachments/files/18201749/swiss_interchange.zip)
+- with error: [swiss_interchange.zip](https://github.com/user-attachments/files/18201749/swiss_interchange.zip)
+- correct one: [swiss_interchange.zip](https://github.com/user-attachments/files/18577272/swiss_interchange.zip)
 
 # NL examples
 - [NeTEx_TESO_TESO_20241112_20241112.xml.gz](https://github.com/user-attachments/files/18202156/NeTEx_TESO_TESO_20241112_20241112.xml.gz)
