@@ -19,6 +19,8 @@ A simple NeTEx to show interchanges
 # Blablacar
 [blablacar.zip](https://github.com/user-attachments/files/18202184/blablacar.zip)
 
+# Switzerland
+- swiss4 example: [swiss4.zip](https://github.com/user-attachments/files/18593829/swiss4.zip)
 # Italy
 - Lombardy: [IT-ITC4-TRENITALIA_126_L1.xml.gz](https://github.com/user-attachments/files/18585826/IT-ITC4-TRENITALIA_126_L1.xml.gz) (not valid version-id)
 - 5T: [IT-ITC1-TRENITALIA_L1.xml.gz](https://github.com/user-attachments/files/18589535/IT-ITC1-TRENITALIA_L1.xml.gz)
