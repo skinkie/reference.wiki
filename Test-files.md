@@ -9,7 +9,7 @@ A simple NeTEx to show interchanges
 
 - with error: [swiss_interchange.zip](https://github.com/user-attachments/files/18201749/swiss_interchange.zip)
 - correct one: [swiss_interchange.zip](https://github.com/user-attachments/files/18577272/swiss_interchange.zip)
-- with coordinates: [swiss_interchange.zip](https://github.com/user-attachments/files/18869986/swiss_interchange.zip)
+- with coordinates: [swiss_interchange.zip](https://github.com/user-attachments/files/18870701/swiss_interchange.zip)
 - Line referenced only through ResponsibilitySet to Operator: [swiss_interchange_resp_set_only.zip](https://github.com/user-attachments/files/18885408/swiss_interchange_resp_set_only.zip)
 
 # NL examples
