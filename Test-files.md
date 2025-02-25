@@ -23,7 +23,13 @@ A simple NeTEx to show interchanges
 
 # Switzerland
 - swiss4 example: [swiss4.zip](https://github.com/user-attachments/files/18593829/swiss4.zip)
+
 # Italy
 - Lombardy: [IT-ITC4-TRENITALIA_126_L1.xml.gz](https://github.com/user-attachments/files/18585826/IT-ITC4-TRENITALIA_126_L1.xml.gz) (not valid version-id)
 - 5T: [IT-ITC1-TRENITALIA_L1.xml.gz](https://github.com/user-attachments/files/18589535/IT-ITC1-TRENITALIA_L1.xml.gz)
 
+
+# Australia
+- Testfile from Webpage:
+- Exampe file (see license https://mobilitydata.gv.at/sites/default/files/metadataset/contract_examples/[Lizenzvereinbarung_DBP_v1.1.pdf] data from https://mobilitydata.gv.at/daten/soll-fahrplandaten-netex:  
+[20250224-2317_netex_vmobil_2025.zip](https://github.com/user-attachments/files/18965099/20250224-2317_netex_vmobil_2025.zip) Do not use for stuff forbbiden by the license agreement.
