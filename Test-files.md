@@ -30,6 +30,9 @@ A simple NeTEx to show interchanges
 
 
 # Australia
+Data source: Mobilitätsverbünde Österreich OG – https.//data.mobilitaetsverbuende.at
+License: https://mobilitaetsverbuende.at/wp-content/uploads/License-Agreement_DE_EN_DBP_v1.1.pdf
+Terms of Use: https://mobilitaetsverbuende.atlassian.net/wiki/spaces/DBP/pages/185237505/Terms+of+Use
+
 - Testfile from Webpage:
-- Exampe file (see license https://mobilitydata.gv.at/sites/default/files/metadataset/contract_examples/[Lizenzvereinbarung_DBP_v1.1.pdf] data from https://mobilitydata.gv.at/daten/soll-fahrplandaten-netex:  
-[20250224-2317_netex_vmobil_2025.zip](https://github.com/user-attachments/files/18965099/20250224-2317_netex_vmobil_2025.zip) Do not use for stuff forbbiden by the license agreement.
+- Exampe file VVV:[20250224-2317_netex_vmobil_2025.zip](https://github.com/user-attachments/files/18965099/20250224-2317_netex_vmobil_2025.zip) 
