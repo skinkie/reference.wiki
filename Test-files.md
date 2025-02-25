@@ -29,7 +29,7 @@ A simple NeTEx to show interchanges
 - 5T: [IT-ITC1-TRENITALIA_L1.xml.gz](https://github.com/user-attachments/files/18589535/IT-ITC1-TRENITALIA_L1.xml.gz)
 
 
-# Australia
+# Austria
 Data source: Mobilitätsverbünde Österreich OG – https.//data.mobilitaetsverbuende.at
 License: https://mobilitaetsverbuende.at/wp-content/uploads/License-Agreement_DE_EN_DBP_v1.1.pdf
 Terms of Use: https://mobilitaetsverbuende.atlassian.net/wiki/spaces/DBP/pages/185237505/Terms+of+Use
