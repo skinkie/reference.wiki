@@ -35,7 +35,14 @@ There are auxiliary steps that:
 - load data from URL
 - write result files to an ftp server
 
-## Importing NeTEx
+## Scripts
+- The pipelines can be defined as simple scripts (in the form of a block with a sequence of scripts).
+- Some variables are supported.
+- A block stops, if it runs into an error.
+
+## Logging
+- 
+## Importing NeTEx sequence diagram
 
 ```mermaid
 sequenceDiagram
@@ -61,7 +68,7 @@ Python Dataclasses->>DuckDB: Recursively resolve:<br /> 1. embedded objects with
 end
 ```
 
-# Transformation NeTEx
+# Transformation NeTEx sequence diagram
 ```mermaid
 sequenceDiagram
 title PyNeTExConv: Transformation (generalisation)
